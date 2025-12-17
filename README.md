@@ -1,8 +1,5 @@
 # GitLite – Lightweight Version Control System
 
-**Duration:** Oct 2024 – Dec 2024  
-**Type:** Self Project  
-
 ## 1. Introduction
 GitLite is a custom-built, lightweight version control system (VCS) implemented in C++, inspired by Git’s core architecture and functionality. It allows developers to efficiently track file changes, manage multiple branches, and revert to previous states. The system provides essential version control commands like `add`, `commit`, `branch`, `checkout`, `revert`, and `diff`, while ensuring storage efficiency through compression and data integrity via cryptographic hashing.
 
